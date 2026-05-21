@@ -24,8 +24,8 @@
 
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: #f3f4f6; /* Light gray background matching your image snippet */
-            color: #1f2937; /* Dark slate text */
+            background-color: #f3f4f6; 
+            color: #1f2937; 
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -44,27 +44,46 @@
             font-weight: 800;
             letter-spacing: 0.05em;
             text-transform: uppercase;
-            margin-bottom: 2rem;
+            margin-top: 2rem; /* Added margin-top since icons are now above */
             color: #111827;
         }
 
         .social-icons {
             display: flex;
             justify-content: center;
-            gap: 2rem; /* Spacing between icons */
+            gap: 2rem; 
         }
 
         .social-icons a {
-            color: #2c3e50; /* Matching the dark slate color from your image */
-            font-size: 2rem; /* Size of the icons */
-            transition: transform 0.2s ease, color 0.2s ease;
+            font-size: 2.5rem; /* Slightly increased size for brand presence */
+            transition: transform 0.2s ease, opacity 0.2s ease;
             text-decoration: none;
         }
 
-        /* Subtle hover effect */
+        /* Original Brand Colors */
+        .social-icons .facebook {
+            color: #1877F2;
+        }
+
+        .social-icons .youtube {
+            color: #FF0000;
+        }
+
+        /* Instagram uses a stylized gradient */
+        .social-icons .instagram {
+            color: #E1306C; 
+        }
+
+        /* TikTok uses a combination of cyan, red, and black/dark elements */
+        .social-icons .tiktok {
+            color: #010101;
+            text-shadow: -2px -2px 0 #00f2fe, 2px 2px 0 #fe0979;
+        }
+
+        /* Hover effect */
         .social-icons a:hover {
             transform: translateY(-3px);
-            color: #000000; 
+            opacity: 0.8;
         }
 
         /* Mobile responsiveness */
@@ -76,7 +95,7 @@
                 gap: 1.5rem;
             }
             .social-icons a {
-                font-size: 1.75rem;
+                font-size: 2rem;
             }
         }
     </style>
@@ -84,14 +103,15 @@
 <body>
 
     <div class="container">
-        <h1>Under Maintenance</h1>
-        
+        <!-- Social Icons moved above the heading -->
         <div class="social-icons">
-            <a href="https://www.facebook.com/groups/795791053941687" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-            <a href="https://www.youtube.com/@RoboBG" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-            <a href="https://www.instagram.com/robobg/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="https://www.tiktok.com/@robobg" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="https://www.facebook.com/groups/795791053941687" target="_blank" aria-label="Facebook" class="facebook"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.youtube.com/@RoboBG" target="_blank" aria-label="YouTube" class="youtube"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.instagram.com/robobg/" target="_blank" aria-label="Instagram" class="instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@robobg" target="_blank" aria-label="TikTok" class="tiktok"><i class="fab fa-tiktok"></i></a>
         </div>
+
+        <h1>Under Maintenance</h1>
     </div>
 
 </body>

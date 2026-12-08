@@ -1,5 +1,6 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bg">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,7 +12,6 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-TE3VZ48F5F');
     </script>
 
@@ -23,20 +23,22 @@
         }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: #f3f4f6; 
-            color: #1f2937; 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
-            height: 100vh;
+            min-height: 100vh;
             text-align: center;
             padding: 20px;
         }
 
         .container {
             max-width: 600px;
+            width: 100%;
         }
 
         h1 {
@@ -48,7 +50,6 @@
             color: #111827;
         }
 
-        /* ✅ FLOATING LOGO BADGE (UPDATED) */
         h3 {
             position: absolute;
             top: 20px;
@@ -61,35 +62,83 @@
             display: inline-block;
             padding: 10px 18px;
             border-radius: 999px;
-
             font-size: 1.1rem;
             font-weight: 800;
             letter-spacing: 0.08em;
             text-decoration: none;
-
-            color: #111827;
-
+            color: #14223a;
             background: rgba(255, 255, 255, 0.6);
             backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-
             border: 1px solid rgba(0, 0, 0, 0.08);
-
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-
-            transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+            transition: 0.2s ease;
         }
 
         h3 a:hover {
             transform: translateY(-2px);
             box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
-            background: rgba(255, 255, 255, 0.85);
+            background: white;
         }
+
+        /* CONTACT SECTION */
+
+        .contact-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #14223a;
+            margin-bottom: 22px;
+        }
+
+        .contact-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 35px;
+        }
+
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 13px 22px;
+            min-width: 145px;
+            border-radius: 10px;
+            text-decoration: none;
+            color: white;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .contact-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+        }
+
+        .whatsapp {
+            background: #25D366;
+        }
+
+        .messenger {
+            background: #1877F2;
+        }
+
+        .viber {
+            background: #7360F2;
+        }
+
+        .contact-btn i {
+            font-size: 1.3rem;
+        }
+
+        /* SOCIAL MEDIA */
 
         .social-icons {
             display: flex;
             justify-content: center;
-            gap: 2rem; 
+            gap: 2rem;
         }
 
         .social-icons a {
@@ -101,9 +150,11 @@
         .social-icons .facebook { color: #1877F2; }
         .social-icons .youtube { color: #FF0000; }
         .social-icons .instagram { color: #E1306C; }
+
         .social-icons .tiktok {
             color: #010101;
-            text-shadow: -2px -2px 0 #00f2fe, 2px 2px 0 #fe0979;
+            text-shadow: -2px -2px 0 #00f2fe,
+                         2px 2px 0 #fe0979;
         }
 
         .social-icons a:hover {
@@ -113,8 +164,28 @@
 
         @media (max-width: 480px) {
             h1 { font-size: 2rem; }
-            .social-icons { gap: 1.5rem; }
-            .social-icons a { font-size: 2rem; }
+
+            .contact-title {
+                font-size: 1.3rem;
+            }
+
+            .contact-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .contact-btn {
+                width: 100%;
+                max-width: 260px;
+            }
+
+            .social-icons {
+                gap: 1.5rem;
+            }
+
+            .social-icons a {
+                font-size: 2rem;
+            }
         }
     </style>
 </head>
@@ -122,18 +193,71 @@
 <body>
 
 <h3>
-    <a href="https://www.facebook.com/share/g/1DuVBSBuL9" target="_blank">
+    <a href="https://www.facebook.com/share/g/1DuVBSBuL9" target="_blank" rel="noopener noreferrer">
         Сервиз Робо БГ
     </a>
 </h3>
 
 <div class="container">
 
+    <!-- CONTACT SECTION -->
+
+    <h2 class="contact-title">Свържете се с нас</h2>
+
+    <div class="contact-buttons">
+
+        <a href="https://wa.me/359894391038"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="contact-btn whatsapp">
+            <i class="fab fa-whatsapp"></i>
+            WhatsApp
+        </a>
+
+        <a href="https://m.me/1robobg"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="contact-btn messenger">
+            <i class="fab fa-facebook-messenger"></i>
+            Messenger
+        </a>
+
+        <a href="viber://chat?number=%2B359894391038"
+           class="contact-btn viber">
+            <i class="fab fa-viber"></i>
+            Viber
+        </a>
+
+    </div>
+
+    <!-- SOCIAL MEDIA -->
+
     <div class="social-icons">
-        <a href="https://www.facebook.com/groups/795791053941687" target="_blank" aria-label="Facebook" class="facebook"><i class="fab fa-facebook"></i></a>
-        <a href="https://www.youtube.com/@RoboBG" target="_blank" aria-label="YouTube" class="youtube"><i class="fab fa-youtube"></i></a>
-        <a href="https://www.instagram.com/robobg/" target="_blank" aria-label="Instagram" class="instagram"><i class="fab fa-instagram"></i></a>
-        <a href="https://www.tiktok.com/@robobg" target="_blank" aria-label="TikTok" class="tiktok"><i class="fab fa-tiktok"></i></a>
+
+        <a href="https://www.facebook.com/groups/795791053941687"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Facebook" class="facebook">
+            <i class="fab fa-facebook"></i>
+        </a>
+
+        <a href="https://www.youtube.com/@RoboBG"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="YouTube" class="youtube">
+            <i class="fab fa-youtube"></i>
+        </a>
+
+        <a href="https://www.instagram.com/robobg/"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Instagram" class="instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="https://www.tiktok.com/@robobg"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="TikTok" class="tiktok">
+            <i class="fab fa-tiktok"></i>
+        </a>
+
     </div>
 
     <h1>Under Maintenance</h1>
